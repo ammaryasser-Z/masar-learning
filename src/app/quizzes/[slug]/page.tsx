@@ -11,7 +11,6 @@ const questions = [
   { prompt: "في React، ما الذي يجعل الواجهة تتحدث عند تغيّر قيمة؟", choices: ["اسم المكوّن", "الحالة State", "اسم الملف"], answer: 1, explanation: "تغيير الحالة يطلب من React إعادة عرض الجزء المتأثر من الواجهة." },
 ];
 
-export const instant = false;
 
 export function generateStaticParams() { return courses.map((course) => ({ slug: course.slug })); }
 

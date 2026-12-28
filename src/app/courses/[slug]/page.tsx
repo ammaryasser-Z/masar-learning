@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { ArrowLeft, Check, Clock3, Play, Sparkles } from "lucide-react";
 import { courses, getCourse } from "@/lib/courses";
 
-export const instant = false;
 
 export function generateStaticParams() { return courses.map((course) => ({ slug: course.slug })); }
 

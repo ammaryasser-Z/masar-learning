@@ -4,7 +4,6 @@ import { ArrowLeft, BookOpen, CheckCircle2, Clock3, Play, Terminal } from "lucid
 import LessonActions from "@/components/lesson-actions";
 import { courses, getLesson } from "@/lib/courses";
 
-export const instant = false;
 
 export function generateStaticParams() { return courses.flatMap((course) => course.lessons.map((lesson) => ({ slug: lesson.slug }))); }
 
